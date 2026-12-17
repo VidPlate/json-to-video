@@ -1,0 +1,18 @@
+{
+  "name": "vidplate-json-to-video",
+  "version": "1.0.0",
+  "private": true,
+  "description": "JSON in, MP4 links out: render your own VidPlate video template from a render.json file.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "bin": {
+    "json-to-video": "./json-to-video.mjs"
+  },
+  "scripts": {
+    "start": "node json-to-video.mjs render.json",
+    "test": "node --test test/json-to-video.test.mjs"
+  }
+}

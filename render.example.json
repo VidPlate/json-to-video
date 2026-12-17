@@ -1,0 +1,12 @@
+{
+  "template_id": "tpl_REPLACE_ME",
+  "template_version": "latest",
+  "fields": {
+    "HEADLINE": "Replace with your template's field names",
+    "SUBLINE": "One value per field, checked against the version's schema"
+  },
+  "outputs": [
+    { "format": "REPLACE_WITH_A_FORMAT_KEY", "duration_seconds": 10 }
+  ],
+  "external_id": "my-first-render"
+}
